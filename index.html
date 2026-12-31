@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selby Gurung | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="building">
+        <header class="roof">
+            <h1>Contact me</h1>
+            <nav aria-label="Contact links">
+            <a href="https://www.linkedin.com/in/selbygurung/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/grgselby777" target="_blank" rel="noopener noreferrer">Github</a>
+            <a href="https://www.instagram.com/selby_gg/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </nav>
+
+        </header>
+        <section class="floor bio">
+            <h1>Bio</h1>
+            <p>Selby Gurung</p>
+            <button type="button" id="open-bio">Read Bio</button>
+            <dialog id="bio-dialog" aria-labelledby="bio-title">
+                <h2 id="bio-title">Who am I?</h2>
+                <div class="avatar-placeholder">Avatar placeholder</div>
+                <p>Hey there! My name is Selby Gurung. I’m originally from Phokara, Nepal – born and raised until my family immigrated to the U.S. in 2018. I am currently studying Computer Science and Engineering at NYU. As of right now, I am interested in exploring fields within aviation, urban planning, sustainability, and electronics. I love producing creative ideas to life – weather that’d be any style of art form or building an electronic circuit. I am also big on philosophy, a conspiracy theory geek, and a cook at heart.  </p>
+                <button type = "button" id="close-bio">Close</button>
+            </dialog>
+        </section>
+        <section class="floor office">
+            <h1>Office</h1>
+            <button type="button" id="open-exp">Experience</button>
+            <dialog id="exp-dialog" aria-labelledby="exp-title">
+                <h1 id="exp-title">Work Experience</h1>
+
+                <h3>OP Student Assistant</h3>
+                <h4>New York University Opportunity Program</h4>
+                <h5>Oct. 2026 - Dec. 2026 | New York City, NY</h5>
+                <ul>
+                    <li>Managed evening office and student lounge operations after staff hours 4 days, 15-20 hours a week.</li>
+                    <li>Supervised student spaces, maintained security protocols, and ensured an organized environment. </li>
+                    <li>Assisted academic counselors with administrative workflows, document organization, file tracking, and front-desk coordination with close attention to detail. </li>
+                </ul>
+                
+                <h3>Technology Fellow</h3>
+                <h4>HeadStart Fellowship</h4>
+                <h5>Oct. 2026 - Dec. 2026 | New York City, NY</h5>
+                <ul>
+                    <li>Managed evening office and student lounge operations after staff hours 4 days, 15-20 hours a week.</li>
+                    <li>Supervised student spaces, maintained security protocols, and ensured an organized environment. </li>
+                    <li>Assisted academic counselors with administrative workflows, document organization, file tracking, and front-desk coordination with close attention to detail. </li>
+                </ul>
+
+                <h3>Technology & Strategy Extern</h3>
+                <h4>Cisco High Extenship</h4>
+                <h5>July 2025 | New York City, NY</h5>
+                <ul>
+                    <li>Collaborated on a 6-member team of <30 students nationwide to evaluate and analyze how Cisco hardware and software solutions could optimize Delta Air Lines' flight operations.</li>
+                    <li>Designed translation feature concepts to eliminate navigation jams for non-English speakers and travelers with disabilities. </li>
+                    <li>Presented strategies to 6+ Cisco engineers, earning the Leadership Award (1 of 2 externs) for proactive initiative. </li>
+                </ul>
+
+
+
+                <h1 id="exp-title">Leadership Experience</h1>
+
+                <h3>Leadership Launch Fellow</h3>
+                <h4>NYU Leadership Launch</h4>
+                <h5>Sep. 2026 - Nov. 2026 | New York City, NY</h5>
+
+                <ul>
+                    <li>Selected for an 8-week leadership incubator to build actionable skills in ethical decision-making and cross-functional team management. </li>
+                    <li>Led 2 community service initiatives, including meal service operations at Xavier Mission Soup Kitchen, to apply team coordination and collaborative problem-solving in fast-paced environments. </li>
+                </ul>
+
+                <h3>Co-founder & Sub-cordinator</h3>
+                <h4>Gurung Tamu Student Club</h4>
+                <h5>Nov. 2023 - Aug. 2026 | New York City, NY</h5>
+
+                <ul>
+                    <li>Mentored first-generation and underprivileged Nepalese youth ages 6–18 through academic workshops and personal guidance to foster long-term educational achievement. </li>
+                    <li>Hosted 15+ cultural/career events, distributed 100+ meal packages, and raised $4,100 through community fundraisers. </li>
+                </ul>
+
+                <button type="button" id="close-exp">Close</button>
+            </dialog>
+
+            <button type="button">Certifications</button>
+            <a href="resume.pdf" target="_blank" rel="noopener noreferrer"> Resume PDF</a>
+        </section>
+        <!-- FOR LATER
+        <section class="floor creative">
+            <h2>Creative Studio</h2>
+        </section>
+        -->
+        <section class="floor garage">
+            <h1>Makerspace</h1>
+            <h2>Projects</h2>
+            <h3>EduCube - Embedded Systems Lead & Project Manager</h3>
+            <p>An interactive gamified and tactile spelling cube, made to foster better memeory retention and a beter learning expeirence for children with learning disabilities.</p>
+            <h4>Functionalities:</h4>
+            <ul>
+                <li>Tactile Learning: press buttons to spell word on the LCD screen. Includes all alphabetical letters from A-Z, plus restart, backspace, submit, and space buttons.</li>
+                <li>Evaluating answers for correctness: Target word is set by the teacher from the computer for the cube to evaluate. After child types word, if target word == typed word, it is correct. Else, wrong.</li>
+                <li>Feedback (visual & audio): Visually, the letters are displayed as pressed on the LCD screen. Audio-wise, each letter as pressed from A-Z is spoken aloud, and when submit button is pressed, "Correct!" and "Try Again!" is also spoken aloud.</li>
+                <li>Additional Features: Handles for easier grip and lift. Braille labels on buttons.</li>
+            </ul>
+            <a href="educube.poster.pdf" target ="_blank" rel="noopener noreferrer">View Final Poster</a>
+            <a href="educube.code.png" target ="_blank" rel="noopener noreferrer">View Code Flowchart</a>
+            <a href="educube.circuit.png" target ="_blank" rel="noopener noreferrer">View Circuit Diagram</a>
+            <a href="educube.cad.png" target ="_blank" rel="noopener noreferrer">View CAD Diagram</a>
+
+        </section>
+    </main>
+
+</body>
+</html>

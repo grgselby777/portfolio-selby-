@@ -1,0 +1,21 @@
+#bio-dialog {
+    box-sizing: border-box;
+    width: 90vm;
+    max-width: 32rem;
+    max-height: 80vh;
+    overflow: auto;
+    padding: 1.5rem;
+    border: 2px solid rgb(0, 0, 0);
+    background: white;
+}
+
+#exp-dialog {
+    box-sizing: border-box;
+    width: 90vm;
+    max-width: 32rem;
+    max-height: 80vh;
+    overflow: auto;
+    padding: 1.5rem;
+    border: 2px solid rgb(0, 0, 0);
+    background: white;
+}
